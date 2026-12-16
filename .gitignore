@@ -31,3 +31,7 @@ Thumbs.db
 
 # Coverage
 coverage/
+
+# Local AI tooling files
+/AGENTS.md
+/.agent/
